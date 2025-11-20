@@ -1,0 +1,72 @@
+# ============================================
+# AI应用工程师学习路线 - Python依赖包
+# ============================================
+
+# 第一阶段：API基础
+# ------------------------------------
+openai>=1.0.0              # OpenAI官方SDK
+python-dotenv>=1.0.0       # 环境变量管理
+requests>=2.31.0           # HTTP请求
+pydantic>=2.0.0            # 数据验证
+tiktoken>=0.5.0            # Token计数（精确）
+
+# 第二阶段：RAG开发
+# ------------------------------------
+# 向量数据库
+chromadb>=0.4.0            # 本地向量数据库
+pinecone-client>=2.2.0     # Pinecone云端向量库（可选）
+
+# Embeddings
+sentence-transformers>=2.2.0  # 开源Embedding模型
+
+# 文档处理
+pypdf>=3.17.0              # PDF解析
+python-docx>=1.0.0         # Word文档
+markdown>=3.5.0            # Markdown解析
+beautifulsoup4>=4.12.0     # HTML解析
+lxml>=4.9.0                # XML解析
+
+# 数据处理
+numpy>=1.24.0              # 数值计算
+pandas>=2.0.0              # 数据处理
+scikit-learn>=1.3.0        # 相似度计算、降维
+
+# 第三阶段：Agent开发
+# ------------------------------------
+langchain>=0.1.0           # LangChain框架
+langchain-openai>=0.0.5    # LangChain OpenAI集成
+langgraph>=0.0.20          # 状态图编排
+langsmith>=0.0.70          # 监控与跟踪
+
+# 第四阶段：工程化
+# ------------------------------------
+# 本地模型部署
+# ollama (通过命令行安装: curl -fsSL https://ollama.ai/install.sh | sh)
+
+# 评估
+ragas>=0.1.0               # RAG评估框架
+deepeval>=0.20.0           # LLM应用评估
+
+# 监控与可观测性
+langfuse>=2.0.0            # 开源监控平台（可选）
+
+# Web界面
+# ------------------------------------
+streamlit>=1.29.0          # 快速构建Web界面
+gradio>=4.0.0              # 另一个UI框架（可选）
+flask>=3.0.0               # 传统Web框架（可选）
+
+# 工具库
+# ------------------------------------
+tenacity>=8.2.0            # 重试机制
+rich>=13.0.0               # 命令行美化
+tqdm>=4.66.0               # 进度条
+python-json-logger>=2.0.0  # 结构化日志
+
+# 开发工具
+# ------------------------------------
+jupyter>=1.0.0             # Jupyter Notebook
+ipython>=8.0.0             # 增强的Python交互式环境
+black>=23.0.0              # 代码格式化
+pytest>=7.4.0              # 单元测试
+
